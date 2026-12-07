@@ -33,6 +33,19 @@ Open the Tampermonkey/Violentmonkey/ScriptCat menu (puzzle-piece icon → this s
 - If a host page already positions its `<pre>` non-`static`, the button rides that positioning; if the host uses `overflow: hidden` on a very short block, the button may clip.
 - No syntax-aware trimming — copies whatever `innerText` returns, including line numbers if the host page renders them inside the `<code>`.
 
+## Project layout
+
+- `add-code-copy-buttons.user.js`: the whole userscript (metadata block plus one IIFE).
+- `okf/`: repository knowledge bundle. Start at `okf/index.md`.
+- `LICENSE`: MIT.
+
+## Development and checks
+
+There is no build step and no package.json in this repo. Edit the `.user.js` file directly.
+
+- `node --check add-code-copy-buttons.user.js` checks syntax.
+- From the parent collection (`chirag127/userscripts`), `pnpm run validate` checks metadata and `pnpm test` runs its Node tests.
+
 ## License
 
 MIT. See [LICENSE](../../LICENSE).
