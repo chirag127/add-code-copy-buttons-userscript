@@ -48,4 +48,4 @@ There is no build step and no package.json in this repo. Edit the `.user.js` fil
 
 ## License
 
-MIT. See [LICENSE](../../LICENSE).
+MIT. See [LICENSE](LICENSE).
