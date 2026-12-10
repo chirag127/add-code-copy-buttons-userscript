@@ -2,7 +2,7 @@
 
 # add-code-copy-buttons
 
-[⭐ Star this Repo ⭐](https://github.com/chirag127/userscripts)
+[⭐ Star this Repo ⭐](https://github.com/chirag127/add-code-copy-buttons-userscript)
 
 Injects a small "copy" button on every `<pre><code>` block so you can grab a snippet without hand-selecting. One click copies the code; the button flashes "copied" for a second.
 
@@ -10,7 +10,7 @@ Injects a small "copy" button on every `<pre><code>` block so you can grab a sni
 
 [Click here to install in Tampermonkey / Violentmonkey / ScriptCat](https://raw.githubusercontent.com/chirag127/add-code-copy-buttons-userscript/main/add-code-copy-buttons.user.js)
 
-Auto-updates on every push via the `@updateURL` metadata.
+Updates come through the `@updateURL` metadata. Your userscript manager installs a new release only when the script's `@version` goes up, not on every push.
 
 ## Behavior
 

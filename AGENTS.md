@@ -38,8 +38,9 @@ Collection checks run from the parent `userscripts` folder (defined in its
 ## Constraints
 
 - Keep the script a single `.user.js` file with no dependencies.
-- Bump `@version` on every behavior change; `@updateURL` and `@downloadURL`
-  point at the raw file on `main`, so pushes reach users.
+- Bump `@version` on every behavior change. `@updateURL` and `@downloadURL`
+  point at the raw file on `main`, but managers update users only when
+  `@version` increases; a push without a bump reaches no one.
 - The per-block copy button is the script's purpose. Add no other on-page
   launchers or panels; settings go in the userscript manager menu
   (`GM_registerMenuCommand`).
